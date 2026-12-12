@@ -1,6 +1,6 @@
 ---
 # defaults file for pluto
-pluto_ver: 5.24.6
+pluto_ver: 5.24.7
 pluto_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -1545,3 +1545,21 @@ pluto_checksums:
     windows_amd64: sha256:31198fd4873be04ec44d55e0973455a57c47126df84869c66bbc3484a7562df2
     # https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_windows_arm64.tar.gz
     windows_arm64: sha256:0d5eb1465083f073f10a52aa9a6fb727f85f3f788070596069d2141034e0a7f0
+  # https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/checksums.txt
+  '5.24.7':
+    # https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_darwin_amd64.tar.gz
+    darwin_amd64: sha256:cf3d98a01f62d20078bf3b3ef8f82e91acc979692daa5ec0067e40dc68fab417
+    # https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_darwin_arm64.tar.gz
+    darwin_arm64: sha256:33b1d8742c948d54c1168bdec72792bd24372850f19a20ceb653a02d47a2bb7b
+    # https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_linux_amd64.tar.gz
+    linux_amd64: sha256:32893d46f2af9de39c124e09be8ab64bfbe36479c672fd4528b304907e7df7cb
+    # https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_linux_arm64.tar.gz
+    linux_arm64: sha256:339a176929daf16db03be4fe0a397b3dd52984bbc29bfaac89bb295199462a4c
+    # https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_linux_armv6.tar.gz
+    linux_armv6: sha256:0badfc20b21c7cfb16d9f814e5c23c0bae00b4598d97e8535b0d584ca5a95fba
+    # https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_linux_armv7.tar.gz
+    linux_armv7: sha256:4b8ff9ba4073ef7d946cd6aa94e095bfc5ecc6eb8c4b1ead060b078615e365a4
+    # https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_windows_amd64.tar.gz
+    windows_amd64: sha256:c44305defdd71014da05123a634fe59bee29d2841b341c0d33815b58f5ce4013
+    # https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_windows_arm64.tar.gz
+    windows_arm64: sha256:591aa64821ddbd84b12a75b27693c149d8f2fff97f254545c3d97c0ca15c843b

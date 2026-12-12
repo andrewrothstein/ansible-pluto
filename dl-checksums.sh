@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 set -e
-DIR=~/Downloads
+DIR=$(mktemp -d)
+trap 'rm -rf "$DIR"' EXIT
 MIRROR=https://github.com/FairwindsOps/pluto/releases/download
 APP=pluto
 
@@ -31,10 +32,8 @@ dl_ver() {
     local ver=$1
     local url="${MIRROR}/v$ver/checksums.txt"
     local lchecksums="${DIR}/${APP}_${ver}_checksums.txt"
-    if [ ! -e $lchecksums ];
-    then
-        curl -fsSL --proto '=https' --tlsv1.2 -o "$lchecksums" "$url"
-    fi
+    # always download fresh; never trust a cached file
+    curl -fsSL --proto '=https' --tlsv1.2 -o "$lchecksums" "$url"
 
     printf "  # %s\n" "$url"
     printf "  '%s':\n" "$ver"
@@ -49,6 +48,6 @@ dl_ver() {
     dl "$ver" "$lchecksums" windows arm64
 }
 
-for v in "${@:-5.24.6}"; do
+for v in "${@:-5.24.7}"; do
     dl_ver "$v"
 done
